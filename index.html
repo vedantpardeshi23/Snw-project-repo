@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Fantasy Football Guide</title>
+<style>
+body {
+    font-family: 'Arial', sans-serif;
+    background-image: url('/Gemini_Generated_Image_5lrawz5lrawz5lra.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    color: white;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+header {
+    text-align: center;
+    background: linear-gradient(135deg, rgba(0,0,0,0.8), rgba(0,0,0,0.6));
+    padding: 30px 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    border-bottom: 3px solid #F9D342;
+}
+header h1 {
+    font-size: 50px;
+    color: #F9D342;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+header p {
+    font-size: 18px;
+    margin: 10px 0 0;
+    opacity: 0.9;
+}
+.part1, .rules, .FANTASY {
+    padding: 25px;
+    background-color: rgba(0,0,0,0.7);
+    margin: 20px auto;
+    border-radius: 15px;
+    max-width: 1200px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+    border: 1px solid rgba(249, 211, 66, 0.3);
+}
+.part1 h2, .rules h2, .FANTASY h2 {
+    color: #F9D342;
+    font-size: 28px;
+    margin-bottom: 15px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+.rules {
+    background-color: rgba(255,255,255,0.15);
+    border: 1px solid rgba(249, 211, 66, 0.5);
+}
+.players {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+.players h2 {
+    width: 100%;
+    text-align: center;
+    font-size: 32px;
+    color: #F9D342;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+.player {
+    width: 200px;
+    text-align: center;
+    margin: 15px;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(249, 211, 66, 0.3);
+}
+.player:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+}
+.player img {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 2px solid #F9D342;
+}
+.player a {
+    text-decoration: none;
+    color: #F9D342;
+    font-weight: bold;
+    font-size: 18px;
+    display: block;
+    margin-top: 10px;
+    transition: color 0.3s ease;
+}
+.player a:hover {
+    color: #F0B400;
+}
+form {
+    padding: 25px;
+    margin: 20px auto;
+    background-color: rgba(0,0,0,0.8);
+    border-radius: 15px;
+    max-width: 600px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+    border: 1px solid rgba(249, 211, 66, 0.3);
+}
+form h2 {
+    color: #F9D342;
+    font-size: 28px;
+    margin-bottom: 15px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+input, textarea {
+    width: calc(100% - 20px);
+    margin: 10px 0;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgba(255,255,255,0.9);
+    color: #333;
+    font-size: 16px;
+}
+input:focus, textarea:focus {
+    outline: none;
+    border: 2px solid #F9D342;
+}
+button {
+    background-color: #F9D342;
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+button:hover {
+    background-color: #F0B400;
+    transform: translateY(-2px);
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(0,0,0,0.8);
+    margin-top: 20px;
+    box-shadow: 0 -4px 8px rgba(0,0,0,0.5);
+    border-top: 3px solid #F9D342;
+}
+footer p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.8;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 36px;
+    }
+    .players {
+        flex-direction: column;
+        align-items: center;
+    }
+    .player {
+        width: 90%;
+        max-width: 300px;
+    }
+    form {
+        width: 90%;
+        margin: 20px auto;
+    }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Fantasy Football Guide</h1>
+<p>Your all-in-one beginner guide to the world of football and fantasy leagues!</p>
+</header>
+<div class="part1">
+<h2>What is Football?</h2>
+<p>Football, known as soccer in some countries, is the world’s most popular sport. It’s played between two teams of 11 players with a spherical ball. The objective is simple—score more goals than the opponent. The game is full of passion, skill, and teamwork, loved by millions across the globe.</p>
+</div>
+<div class="rules">
+<h2>Rules of Football</h2>
+<ul>
+<li>Each team has 11 players, including a goalkeeper.</li>
+<li>Match lasts 90 minutes divided into two halves of 45 minutes.</li>
+<li>A goal is scored when the entire ball crosses the goal line.</li>
+<li>Players can’t use their hands (except the goalkeeper inside the penalty area).</li>
+<li>Fouls, offside rules, and penalties make the game fair and exciting.</li>
+</ul>
+</div>
+<div class="FANTASY">
+<h2>About Fantasy Football</h2>
+<p>Fantasy Football is a thrilling virtual game where fans step into the role of team managers and showcase their footballing knowledge to the world. You create your own dream team by selecting real-life players from different clubs. Every pass, assist, clean sheet, or goal that your players produce in real matches earns you points in your fantasy league. The better your selections perform in real life, the higher your ranking climbs in the fantasy tables.</p>
+<p>It’s a test of your strategy, analysis, and decision-making. You have to study player form, fixture difficulty, and even possible injuries. Each week, you can make transfers, change captains, and adjust your lineup to stay ahead of competitors. Millions of people from all over the world participate, making it a global competition of minds and football passion.</p>
+<p>Fantasy Football combines the fun of being a manager with the excitement of live football. Fans don’t just watch matches—they live them. Every pass matters, every goal changes the leaderboard, and every missed penalty can cost you crucial points. It’s more than a game—it’s an experience that connects fans, strategy, and the love for football into one addictive platform.</p>
+</div>
+<div class="players">
+<h2>Famous Players</h2>
+<div class="player">
+<a href="https://en.wikipedia.org/wiki/Lionel_Messi" target="_blank">
+<img src="https://fifpro.org/media/5chb3dva/lionel-messi_imago1019567000h.jpg?rxy=0.32986930611281567,0.18704579979466449&rnd=133378758718600000" alt="Messi">
+<p>Lionel Messi</p>
+</a>
+</div>
+<div class="player">
+<a href="https://en.wikipedia.org/wiki/Cristiano_Ronaldo" target="_blank">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg" alt="Ronaldo">
+<p>Cristiano Ronaldo</p>
+</a>
+</div>
+<div class="player">
+<a href="https://en.wikipedia.org/wiki/Neymar" target="_blank">
+<img src="https://images.ctfassets.net/3mv54pzvptwz/7Jj4ryLGJazS8pDUlCK2Vg/0720ffad6fe1c0587dd1f9df0c323b01/54331642772_05fa9ffe6b_o_dentro.jpg" alt="Neymar">
+<p>Neymar Jr</p>
+</a>
+</div>
+<div class="player">
+<a href="https://en.wikipedia.org/wiki/Pelé" target="_blank">
+<img src="https://static.dw.com/image/61527609_803.jpg" alt="Pele">
+<p>Pele</p>
+</a>
+</div>
+<div class="player">
+<a href="https://en.wikipedia.org/wiki/Diego_Maradona" target="_blank">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Maradona-Mundial_86_con_la_copa.JPG/960px-Maradona-Mundial_86_con_la_copa.JPG" alt="Maradona">
+<p>Diego Maradona</p>
+</a>
+</div>
+</div>
+<form>
+<h2>Contact Us</h2>
+<p>Have questions or suggestions? Fill out the form below!</p>
+<input type="text" placeholder="Your Name" required><br>
+<input type="email" placeholder="Your Email" required><br>
+<textarea rows="4" placeholder="Your Message"></textarea><br>
+<button type="submit">Submit</button>
+</form>
+<footer>
+<p>© 2025 Fantasy Football Guide | Created by Vedant</p>
+</footer>
+</body>
+</html>
